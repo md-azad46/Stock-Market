@@ -1,0 +1,2 @@
+RegisterFrame$1
+RegisterFrame
