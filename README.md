@@ -314,11 +314,6 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
 
 ## ⭐ Show Your Support
 
@@ -337,5 +332,3 @@ If you found this project helpful, please give it a ⭐ on GitHub!
 **Made with ❤️ by Md. Azad**
 ```
 
----
-ি আপনার GitHub রিপোজিটরিতে যোগ করুন। আপনার প্রজেক্ট এখন **পেশাদার** দেখাবে! 🚀
